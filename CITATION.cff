@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below. A citation for the article will be added when it is posted."
+title: "Ku-HL-PATP code supplement: Half-Line PATP, exact structure of the two-sided extension of a signed-parity fractional polynomial dictionary"
+authors:
+  - family-names: Zabolotnii
+    given-names: Serhii
+type: software
+license: MIT
+repository-code: "https://github.com/SZabolotnii/Ku-HL-PATP-code-supplement"
+date-released: 2026-12-13

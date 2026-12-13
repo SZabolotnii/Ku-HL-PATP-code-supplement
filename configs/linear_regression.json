@@ -1,0 +1,26 @@
+{
+  "study_id": "hl_patp_linear_regression",
+  "description": "Primary fixed-design simple linear-regression harness for HL-PATP",
+  "scenario_manifests": [
+    "configs/aepd_patp_s2.json",
+    "configs/aepd_patp_s3.json"
+  ],
+  "beta_true": [1.0, 1.0],
+  "order": 2,
+  "design": "fixed_centered_unit_second_moment",
+  "alpha_step": 0.05,
+  "feasible_alpha_floor": 0.15,
+  "fixed_alpha_plus": 0.45,
+  "fixed_alpha_minus": 0.75,
+  "condition_limit": 100000000.0,
+  "free_exponent_min": 0.6,
+  "free_exponent_max": 2.6,
+  "free_exponent_step": 0.2,
+  "sample_sizes": [50, 100, 200, 500, 1000, 2000, 5000],
+  "pilot_sample_sizes": [50, 200, 1000],
+  "pilot_reps": 100,
+  "publication_reps": 2000,
+  "bootstrap_reps": 1000,
+  "pilot_bootstrap_reps": 200,
+  "seed": 20260809
+}

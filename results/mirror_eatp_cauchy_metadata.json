@@ -1,0 +1,48 @@
+{
+  "study_id": "mirror_eatp_cauchy_panel",
+  "stage": "robustness panel (infinite variance)",
+  "scale_pairs": [
+    {
+      "id": "C-sym-1",
+      "scale_left": 1.0,
+      "scale_right": 1.0
+    },
+    {
+      "id": "C-asym-2",
+      "scale_left": 1.0,
+      "scale_right": 2.0
+    },
+    {
+      "id": "C-asym-4",
+      "scale_left": 1.0,
+      "scale_right": 4.0
+    },
+    {
+      "id": "C-mirror-2",
+      "scale_left": 2.0,
+      "scale_right": 1.0
+    },
+    {
+      "id": "C-narrow",
+      "scale_left": 0.5,
+      "scale_right": 1.5
+    }
+  ],
+  "sample_sizes": [
+    200,
+    1000,
+    5000
+  ],
+  "replications": 1000,
+  "bootstrap_replications": 1000,
+  "seed": 20260808,
+  "metrics": "median absolute error, IQR, median trace, catastrophic rate",
+  "excluded_metrics": "RMSE, variance factor g and PMM-relative efficiency are undefined because c_2 does not exist for this family",
+  "catastrophic_threshold_squared_trace": 1.0,
+  "max_mirror_fallback_rate": 1.0,
+  "max_catastrophic_rate": 1.0,
+  "artifacts": [
+    "results/mirror_eatp_cauchy_replications.csv",
+    "results/mirror_eatp_cauchy_summary.csv"
+  ]
+}

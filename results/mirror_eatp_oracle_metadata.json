@@ -1,0 +1,19 @@
+{
+  "study_id": "mirror_eatp_oracle_gate",
+  "stage": "A (oracle only; no feasible estimator, no Monte Carlo)",
+  "order": 2,
+  "alpha_grid_step": 0.05,
+  "condition_limit": 10000000000.0,
+  "degeneracy_band": 0.02,
+  "regular_alpha_floor": 0.0,
+  "laws": 18,
+  "asymmetric_laws": 8,
+  "symmetric_laws": 10,
+  "asymmetric_equal_budget_wins": 8,
+  "symmetric_equal_budget_wins": 0,
+  "max_symmetric_neutrality_deviation": 1.9984014443252818e-15,
+  "artifacts": [
+    "results/mirror_eatp_oracle_sweep.csv",
+    "results/mirror_eatp_oracle_summary.csv"
+  ]
+}

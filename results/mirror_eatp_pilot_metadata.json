@@ -1,0 +1,121 @@
+{
+  "study_id": "mirror_eatp",
+  "stage": "B (pilot)",
+  "scenarios": 15,
+  "asymmetric_scenarios": 8,
+  "sample_sizes": [
+    50,
+    200,
+    1000,
+    5000
+  ],
+  "replications": 100,
+  "bootstrap_replications": 200,
+  "seed": 20260808,
+  "order": 2,
+  "feasible_alpha_floor": 0.15,
+  "condition_limit": 100000000.0,
+  "methods": [
+    "nls",
+    "pmm2_feasible",
+    "pmm3_feasible",
+    "patp_feasible",
+    "mirror_fixed",
+    "mirror_grid",
+    "mirror_entropy",
+    "mirror_expectile",
+    "fullline_free",
+    "patp_oracle",
+    "mirror_oracle"
+  ],
+  "trace_definition": "squared Euclidean error of (A, Omega, Phi) against the true theta",
+  "confirmation_rule": "upper end of the paired bootstrap CI for the trace MSE ratio < 1",
+  "common_random_numbers": "shared uniforms across methods and scenarios",
+  "mirror_grid_confirmed_better_than_patp": [
+    [
+      "A1L",
+      200
+    ],
+    [
+      "A1L",
+      5000
+    ],
+    [
+      "A1R",
+      200
+    ],
+    [
+      "A1R",
+      1000
+    ],
+    [
+      "A1R",
+      5000
+    ],
+    [
+      "A2L",
+      200
+    ],
+    [
+      "A2L",
+      1000
+    ],
+    [
+      "A2L",
+      5000
+    ],
+    [
+      "A2R",
+      1000
+    ],
+    [
+      "A2R",
+      5000
+    ],
+    [
+      "A4R",
+      1000
+    ],
+    [
+      "A4R",
+      5000
+    ]
+  ],
+  "mirror_grid_confirmed_better_than_pmm2": [
+    [
+      "A1L",
+      5000
+    ],
+    [
+      "A2R",
+      1000
+    ],
+    [
+      "A2R",
+      5000
+    ],
+    [
+      "A4L",
+      5000
+    ],
+    [
+      "A4R",
+      5000
+    ]
+  ],
+  "symmetric_cells_with_confirmed_harm": [
+    [
+      "S075",
+      200
+    ],
+    [
+      "S300",
+      1000
+    ]
+  ],
+  "max_mirror_fallback_rate": 0.09,
+  "artifacts": [
+    "results/mirror_eatp_pilot_replications.csv",
+    "results/mirror_eatp_pilot_summary.csv"
+  ]
+}

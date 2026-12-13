@@ -1,0 +1,74 @@
+{
+  "study_id": "mirror_eatp_linear_regression",
+  "tag": "pilot",
+  "stage": "pilot",
+  "model": "y_i = beta_0 + beta_1 x_i + epsilon_i",
+  "beta_true": [
+    1.0,
+    1.0
+  ],
+  "design": "fixed_centered_unit_second_moment",
+  "primary_estimand": "beta_1",
+  "intercept_boundary": "same-sample centred feasible scores have zero intercept correction; external or cross-fitted nuisance centring is required for a full intercept claim",
+  "sample_sizes": [
+    50,
+    200,
+    1000
+  ],
+  "replications": 100,
+  "bootstrap_replications": 200,
+  "seed": 20260809,
+  "scenarios": [
+    "A0",
+    "A1L",
+    "A1R",
+    "A2L",
+    "A2R",
+    "A3L",
+    "A3R",
+    "A4L",
+    "A4R",
+    "S075",
+    "S100",
+    "S150",
+    "S200",
+    "S300",
+    "S500"
+  ],
+  "methods": [
+    "ols",
+    "pmm2_feasible",
+    "pmm3_feasible",
+    "patp_feasible",
+    "mirror_fixed",
+    "mirror_grid",
+    "mirror_entropy",
+    "mirror_expectile",
+    "fullline_free",
+    "patp_oracle",
+    "mirror_oracle"
+  ],
+  "design_checks": {
+    "50": {
+      "mean_x": 3.1086244689504386e-17,
+      "mean_x2": 0.9999999999999999,
+      "max_abs_q_minus_identity": 3.3306690738754696e-16
+    },
+    "200": {
+      "mean_x": 7.105427357601002e-17,
+      "mean_x2": 0.9999999999999997,
+      "max_abs_q_minus_identity": 4.4408920985006264e-17
+    },
+    "1000": {
+      "mean_x": 0.0,
+      "mean_x2": 1.0000000000000002,
+      "max_abs_q_minus_identity": 2.220446049250313e-16
+    }
+  },
+  "coverage_status": "not implemented; belongs to the fixed-feasible E2 gate",
+  "mle_status": "not implemented in this harness",
+  "artifacts": [
+    "results/linear_regression_pilot_replications.csv",
+    "results/linear_regression_pilot_summary.csv"
+  ]
+}

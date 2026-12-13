@@ -1,0 +1,14 @@
+shift=1.5 N=2000 reps=4000 seed=20261101 cell=A2L
+g=0.6643 c2=1.0000 (Q^-1)_11=3.2478
+max |beta0_hat - beta0_tilde|               = 8.008e-02
+max |fitted value at design mean, change|   = 1.776e-15
+empirical Cov sqrt(N)(beta_hat - beta):
+[[ 2.4485 -0.9682]
+ [-0.9682  0.6568]]
+predicted Sigma_or + c2(1-g) e1 e1':
+[[ 2.4932 -0.9955]
+ [-0.9955  0.6637]]
+Sigma_or:
+[[ 2.1576 -0.9955]
+ [-0.9955  0.6637]]
+Monte Carlo SE of a variance entry ~ 0.022 x entry

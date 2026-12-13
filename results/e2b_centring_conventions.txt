@@ -1,0 +1,10 @@
+E2b centring conventions -- scenario A2L, controls (1.00, 0.70), S=2
+design (x, x^2), x uniform grid on (-sqrt3, sqrt3), N=3000, reps=20000, seed=20261031
+g=0.6643 kappa=1.5053 c2=1.0000 q=0.5556 M22=0.3082
+oracle Sigma22=0.3686  T11''' pred=0.5171  K1 pred=0.4720
+
+convention   n_ok   Sigma11 (oracle)      Sigma22   SE22    z vs T11'''  z vs K1
+mixed       20000   0.6693 (0.6639)   0.4701  0.0047    -9.98       -0.41
+raw         20000   0.6698 (0.6639)   0.4590  0.0046   -12.65       -2.84
+recentred   20000   0.6693 (0.6639)   0.5173  0.0052    +0.05       +8.75
+fallbacks: {'mixed': 0, 'raw': 0, 'recentred': 0}

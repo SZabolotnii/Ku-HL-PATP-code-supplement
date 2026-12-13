@@ -1,0 +1,36 @@
+====================================================================================================
+PA1a  reachability of the AEPD-MLE exponent by the frozen map
+====================================================================================================
+id     p_left  p_right   need L   need R  verdict
+A0        2.0      2.0      1.0      1.0  L: rung 2 at alpha=0.5 (S>=2) | R: rung 2 at alpha=0.5 (S>=2)
+A1L       2.0      2.0      1.0      1.0  L: rung 2 at alpha=0.5 (S>=2) | R: rung 2 at alpha=0.5 (S>=2)
+A1R       2.0      2.0      1.0      1.0  L: rung 2 at alpha=0.5 (S>=2) | R: rung 2 at alpha=0.5 (S>=2)
+A2L       1.2      3.0      0.2      2.0  L: UNREACHABLE in the regular domain | R: rung 2 at alpha=1.0 (S>=2)
+A2R       3.0      1.2      2.0      0.2  L: rung 2 at alpha=1.0 (S>=2) | R: UNREACHABLE in the regular domain
+A3L       1.2      3.0      0.2      2.0  L: UNREACHABLE in the regular domain | R: rung 2 at alpha=1.0 (S>=2)
+A3R       3.0      1.2      2.0      0.2  L: rung 2 at alpha=1.0 (S>=2) | R: UNREACHABLE in the regular domain
+A4L       0.8      3.0     -0.2      2.0  L: exponent -0.2 < 0, OUTSIDE the map | R: rung 2 at alpha=1.0 (S>=2)
+A4R       3.0      0.8      2.0     -0.2  L: rung 2 at alpha=1.0 (S>=2) | R: exponent -0.2 < 0, OUTSIDE the map
+
+====================================================================================================
+PA1b  the squeeze: Cramer-Rao floor against the best attainable ladder
+====================================================================================================
+id    split            g_CR     g(S=2)     g(S=3)     g(S=4)   CR gap%  S3 over S2%
+A0    split@mean        1.0        1.0        1.0        1.0    -0.000        0.000
+A0    split@mode        1.0        1.0        1.0        1.0    -0.000        0.000
+A1L   split@mean   0.783171   0.786809   0.785013   0.784243     0.137        0.326
+A1L   split@mode   0.783171   0.783171   0.783171   0.783171     0.000       -0.000
+A1R   split@mean   0.783171   0.786809   0.785013   0.784243     0.137        0.326
+A1R   split@mode   0.783171   0.783171   0.783171   0.783171    -0.000       -0.000
+A2L   split@mean   0.656283   0.664177   0.658026   0.657511     0.187        1.004
+A2L   split@mode   0.656283   0.659268   0.656535    0.65631     0.004        0.449
+A2R   split@mean   0.656283   0.664177   0.658026   0.657511     0.187        1.004
+A2R   split@mode   0.656283   0.659268   0.656535    0.65631     0.004        0.449
+A3L   split@mean   0.921982   0.948742   0.945428   0.937882     1.725        1.145
+A3L   split@mode   0.921982   0.930598   0.922587   0.922043     0.007        0.919
+A3R   split@mean   0.921982   0.948742   0.945428   0.937882     1.725        1.145
+A3R   split@mode   0.921982   0.930598   0.922587   0.922043     0.007        0.919
+A4L   split@mean   0.588728   0.688076   0.674657   0.666815    13.264        3.090
+A4L   split@mode   0.588728   0.677103   0.608382   0.598063     1.586       11.673
+A4R   split@mean   0.588728   0.688076   0.674657   0.666815    13.264        3.090
+A4R   split@mode   0.588728   0.677103   0.608382   0.598063     1.586       11.673

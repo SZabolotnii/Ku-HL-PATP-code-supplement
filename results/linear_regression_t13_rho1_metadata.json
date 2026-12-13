@@ -1,0 +1,25 @@
+{
+  "study_id": "hl_patp_e2_t13_rho1",
+  "purpose": "fixed-control feasible coverage under three nuisance regimes",
+  "predictions_under_test": {
+    "P-COV": "intercept coverage = 2*Phi(z*sqrt(g))-1; slope coverage nominal",
+    "cross_fitting_remark": "regime cross_fit behaves like same_sample, not like external_pilot"
+  },
+  "controls": "population-selected per scenario, frozen before the run",
+  "regimes": [
+    "same_sample",
+    "external_pilot",
+    "cross_fit"
+  ],
+  "k_folds": 5,
+  "pilot_ratio": 1.0,
+  "replications": 3000,
+  "sample_sizes": [
+    4000
+  ],
+  "scenarios": [
+    "A2L"
+  ],
+  "seed": 20260810,
+  "sandwich": "A^-1 B A^-1 / N with A = kappa_hat * Q_N, B = N^-1 sum d d' psi^2"
+}

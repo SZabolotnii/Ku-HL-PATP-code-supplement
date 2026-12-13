@@ -1,0 +1,53 @@
+========================================================================================================
+E5c  unimodality of g(k) across the frozen panel
+========================================================================================================
+cell            S   #min  mode=min   argmin          g   CRgap%  verdict
+A0              2      0     False     -0.4        1.0     0.00  0 minima
+A0              3      2     False   -0.114        1.0    -0.00  2 minima mirror-paired
+
+A1L             2      1      True      0.0  0.7831705    -0.00  unimodal @mode
+A1L             3      1      True      0.0   0.783171     0.00  unimodal @mode
+
+A1R             2      1      True      0.0  0.7831705    -0.00  unimodal @mode
+A1R             3      1      True      0.0   0.783171     0.00  unimodal @mode
+
+A2L             2      1     False   0.0571  0.6585537     0.35  unimodal, OFF mode
+A2L             3      1      True      0.0  0.6565353     0.04  unimodal @mode
+
+A2R             2      1     False  -0.0571  0.6585537     0.35  unimodal, OFF mode
+A2R             3      1      True      0.0  0.6565353     0.04  unimodal @mode
+
+A3L             2      1     False   0.0571  0.9279047     0.64  unimodal, OFF mode
+A3L             3      1      True      0.0   0.922587     0.07  unimodal @mode
+
+A3R             2      1     False  -0.0571  0.9279047     0.64  unimodal, OFF mode
+A3R             3      1      True      0.0   0.922587     0.07  unimodal @mode
+
+A4L             2      2     False    0.114  0.6715736    14.07  2 minima mirror-paired
+A4L             3      1      True      0.0  0.6083817     3.34  unimodal @mode
+
+A4R             2      2     False   -0.114  0.6715736    14.07  2 minima mirror-paired
+A4R             3      1      True      0.0  0.6083817     3.34  unimodal @mode
+
+========================================================================================================
+E5c  plane slice: tau=0.5, one heavy side (where PA1a says the map cannot reach)
+========================================================================================================
+cell            S   #min  mode=min   argmin          g   CRgap%  verdict
+p=0.7/3.0       2      1     False   -0.114  0.1958452    13.18  unimodal, OFF mode
+p=0.7/3.0       3      1      True      0.0  0.1881562     8.74  unimodal @mode
+
+p=0.9/3.0       2      2     False   -0.286  0.4054184     3.35  2 minima
+p=0.9/3.0       3      1      True      0.0  0.3950194     0.70  unimodal @mode
+
+p=1.2/3.0       2      1     False   0.0571  0.6585537     0.35  unimodal, OFF mode
+p=1.2/3.0       3      1      True      0.0  0.6565353     0.04  unimodal @mode
+
+p=0.7/1.6       2      1      True      0.0  0.2618785    14.29  unimodal @mode
+p=0.7/1.6       3      1      True      0.0  0.2529914    10.41  unimodal @mode
+
+p=0.9/1.6       2      1      True      0.0   0.529464     3.04  unimodal @mode
+p=0.9/1.6       3      1      True      0.0  0.5190673     1.02  unimodal @mode
+
+p=0.8/2.0       2      1      True      0.0  0.3706862     4.91  unimodal @mode
+p=0.8/2.0       3      1      True      0.0  0.3625107     2.59  unimodal @mode
+
