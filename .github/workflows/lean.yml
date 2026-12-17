@@ -10,20 +10,7 @@ permissions:
   contents: read
 
 jobs:
-  build:
-    name: lake build + axiom audit
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@v4
-
-      # Installs the toolchain from lean-toolchain, fetches the Mathlib cache
-      # and runs `lake build`.
-      - uses: leanprover/lean-action@v1
-        with:
-          use-mathlib-cache: true
-
-      # Fails if any PATP/HLPATP declaration depends on sorryAx,
-      # native_decide or a declared axiom.
-      - name: Audit axioms
-        run: lake env lean ci/CheckAxioms.lean
+  lean:
+    uses: SZabolotnii/lean-ci/.github/workflows/lean.yml@v1
+    with:
+      roots: "PATP HLPATP"
