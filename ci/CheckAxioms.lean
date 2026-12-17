@@ -25,7 +25,10 @@ def projectRoots : List Name := [`PATP, `HLPATP]
 elab "#audit_project_axioms" : command => do
   let env ← getEnv
   let decls := env.constants.fold (init := (#[] : Array (Name × ConstantInfo)))
-    fun acc n ci => if projectRoots.contains n.getRoot then acc.push (n, ci) else acc
+    -- `privateToUserName` strips the `_private.…` prefix, so private
+    -- declarations are audited too; `collectAxioms` still gets the real name.
+    fun acc n ci =>
+      if projectRoots.contains (privateToUserName n).getRoot then acc.push (n, ci) else acc
   let mut theorems := 0
   let mut bad : Array (Name × Array Name) := #[]
   for (n, ci) in decls do
