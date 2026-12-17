@@ -1,5 +1,7 @@
 # Ku-HL-PATP code supplement
 
+[![Lean](https://github.com/SZabolotnii/Ku-HL-PATP-code-supplement/actions/workflows/lean.yml/badge.svg)](https://github.com/SZabolotnii/Ku-HL-PATP-code-supplement/actions/workflows/lean.yml)
+
 Code, configurations, frozen results and Lean sources for the manuscript
 
 **Half-Line PATP: Exact Structure of the Two-Sided Extension of a Signed-Parity
@@ -73,7 +75,13 @@ Lean/               Lean 4 formalization of the algebraic layer (lakefile.lean)
 
 ```sh
 lake exe cache get && lake build
+lake env lean ci/CheckAxioms.lean   # axiom audit
 ```
+
+The axiom audit lists the axioms behind every declaration in `PATP` and `HLPATP` and
+fails on anything beyond `propext`, `Classical.choice` and `Quot.sound`, so a `sorry`,
+a `native_decide` or a declared `axiom` fails it. CI runs the build and the audit on
+every push and pull request (badge above).
 
 Lean 4 `v4.26.0` with Mathlib `v4.26.0` (see `lean-toolchain`, `lake-manifest.json`).
 It machine-checks the algebra of the exponent map and the dictionary: nesting on the
